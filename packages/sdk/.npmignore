@@ -1,0 +1,4 @@
+.ref/
+test/
+scripts/
+tsconfig*.json
