@@ -1,0 +1,46 @@
+{
+  "name": "@intentseal/mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) stdio server for IntentSeal: seal user purchase intents, verify Ed25519 proof-of-intent receipts offline, arbitrate agent checkout disputes, and translate AP2 / Skyfire / Mastercard Verifiable Intent mandates.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "bin": {
+    "intentseal-mcp": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "intentseal",
+    "agentic-commerce",
+    "proof-of-intent",
+    "ed25519",
+    "disputes",
+    "ap2",
+    "skyfire",
+    "verifiable-intent"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
