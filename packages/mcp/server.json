@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.daniilm09-blip/intentseal",
+  "title": "IntentSeal",
+  "description": "Seal purchase intents, verify Ed25519 receipts offline, and arbitrate AI-agent checkout disputes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://intentseal-khaki.vercel.app",
+  "repository": {
+    "url": "https://github.com/daniilm09-blip/IRON-VAULT",
+    "source": "github",
+    "id": "1503664315",
+    "subfolder": "packages/mcp"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@intentseal/mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "INTENTSEAL_BASE_URL",
+          "description": "IntentSeal node URL. Point this at your own node if you run one.",
+          "isRequired": false,
+          "default": "https://intentseal-khaki.vercel.app",
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

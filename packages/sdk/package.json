@@ -48,14 +48,29 @@
   },
   "keywords": [
     "intentseal",
-    "agentic-commerce",
-    "proof-of-intent",
+    "ai-agents",
+    "agent-commerce",
     "ed25519",
-    "disputes",
+    "proof-of-intent",
+    "chargeback",
+    "dispute-arbitration",
     "ap2",
-    "skyfire",
-    "verifiable-intent"
+    "verifiable-intent",
+    "skyfire"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daniilm09-blip/IRON-VAULT.git",
+    "directory": "packages/sdk"
+  },
+  "homepage": "https://intentseal-khaki.vercel.app",
+  "bugs": {
+    "url": "https://github.com/daniilm09-blip/IRON-VAULT/issues",
+    "email": "ironvault011@gmail.com"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "devDependencies": {
     "@types/node": "^22.20.8",
     "typescript": "^5.9.3"
